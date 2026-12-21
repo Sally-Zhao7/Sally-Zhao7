@@ -8,7 +8,9 @@ I'm looking for **Summer 2027 internships** in machine learning, data science, a
 
 - **[reddit-sentiment-evaluation](https://github.com/Sally-Zhao7/reddit-sentiment-evaluation)**: fine-tuned DistilRoBERTa and a custom PyTorch classifier, benchmarked against lexicon and pretrained baselines on TweetEval (12k examples) for accuracy vs. latency, with a Reddit bot application
 - **[financial-data-analysis-shiny](https://github.com/Sally-Zhao7/financial-data-analysis-shiny)**: an R Shiny dashboard for cleaning financial data, running correlation analysis, and fitting event-impact regressions
-- **Open source:** merged a [PR to NVIDIA NeMo Gym](https://github.com/NVIDIA-NeMo/Gym/pull/3586) that fixes the CLI's "did you mean" helper so it no longer suggests the exact command the user already typed, with regression tests
+- **Open source (NVIDIA NeMo Gym):**
+  - [Multi-turn BIRD text-to-SQL RL environment](https://github.com/NVIDIA-NeMo/Gym/pull/6034) (merged): an LLM agent explores real databases through a read-only SQL tool before answering, scored by an execution-based verifier. Includes guardrails (single read-only statement, timeouts, output truncation), session lifecycle cleanup, and 39 tests.
+  - [CLI "did you mean" fix](https://github.com/NVIDIA-NeMo/Gym/pull/3586) (merged): stops the helper from suggesting the exact command the user already typed, with regression tests.
 
 ### Other experience
 
